@@ -120,6 +120,7 @@ print()
 
 # save
 cbook.save_json_file()
+print()
 
 # load
 cbook = ContactBook()
